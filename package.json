@@ -17,7 +17,8 @@
     "icon.svg",
     "cordis.patch.yml",
     "*.test.js",
-    "README.md"
+    "README.md",
+    "README.ko.md"
   ],
   "dsh": {
     "bundle": {
